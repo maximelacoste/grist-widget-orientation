@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr" data-fr-scheme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<!-- Seuls les fichiers de ce dépôt peuvent s'exécuter, aucun appel réseau. Widget blanc : console, « Refused to … ». -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Affectation ULIS LP</title>
+<link rel="stylesheet" href="vendor/dsfr/dsfr.min.css">
+<link rel="stylesheet" href="vendor/dsfr/utility/icons/icons-arrows/icons-arrows.min.css">
+<link rel="stylesheet" href="vendor/dsfr/utility/icons/icons-system/icons-system.min.css">
+<link rel="stylesheet" href="src/style.css?v=1">
+<script src="vendor/grist/grist-plugin-api.js"></script>
+</head>
+<body>
+<header class="barre">
+  <nav aria-label="Vues">
+    <ul class="fr-btns-group fr-btns-group--inline fr-btns-group--sm">
+      <li><button type="button" class="fr-btn fr-btn--sm" id="vue-pre">Pré-commission</button></li>
+      <li><button type="button" class="fr-btn fr-btn--sm fr-btn--secondary" id="vue-com">Commission d'affectation</button></li>
+    </ul>
+  </nav>
+  <div class="barre__outils">
+    <label class="fr-label" for="jury">Jury</label>
+    <select class="fr-select" id="jury"></select>
+    <button type="button" class="fr-btn fr-btn--sm fr-btn--tertiary" id="btn-proj" aria-pressed="false" hidden>Projection</button>
+    <button type="button" class="fr-btn fr-btn--sm fr-btn--tertiary" id="btn-maj">Actualiser</button>
+  </div>
+</header>
+<div id="alerte" class="alerte" role="status" aria-live="polite"></div>
+<main class="page"><aside class="colonne" id="colonne"></aside><div class="contenu" id="contenu" tabindex="-1"><p>Chargement…</p></div></main>
+<script type="module" src="vendor/dsfr/dsfr.module.min.js"></script>
+<script nomodule src="vendor/dsfr/dsfr.nomodule.min.js"></script>
+<script type="module" src="src/widget.js?v=1"></script>
+</body>
+</html>
